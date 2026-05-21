@@ -1,0 +1,41 @@
+.cell {
+    width: 30px;
+    height: 30px;
+    background-color: #add8e6;
+    border: 2px solid #add8e6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1em;
+    cursor: pointer;
+    user-select: none;
+}
+
+.cell.even{
+    background-color: #93b8c4;
+    border: 2px solid #93b8c4;
+}
+
+.cell.open {
+    background-color: #d2b48c;
+    border-color: #d2b48c;
+}
+
+.cell.open.even{
+    background-color: #b39977;
+    border-color: #b39977;
+}
+
+.image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.cell:hover {
+    filter: brightness(90%);
+}
+
+.cell.open:hover {
+    filter: brightness(90%);
+}
